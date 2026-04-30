@@ -23,4 +23,4 @@ app.get("/", (req, res) => {
   res.send(data[Math.floor(Math.random() * data.length)]);
 });
 
-app.listen();
+app.listen(process.env.PORT || 3000);
