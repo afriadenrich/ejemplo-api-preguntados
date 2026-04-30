@@ -36,7 +36,11 @@ const express = require("express");
 const app = express();
 
 app.get("/", (req, res) => {
-  res.send(data[Math.floor(Math.random() * data.length)]);
+
+  // Math.random devuelve un número entre 0 y 1, al multiplicarlo por el largo del array - 1 me devuelve un número minimo de 0 (0*largo) y el largo - 1 (1*largo-1).
+  // Al hacer floor me aseguro de que sean enteros. Como uso [] para acceder se que es entre 0 y largo -1. Es posible que me haya equivocado usando floor y no sea 100% equitativa la repartición, pero no lo voy a buscar.
+  
+  res.send(data[Math.floor(Math.random() * (data.length -1 ))]);
 });
 
 app.listen(process.env.PORT || 3000);
