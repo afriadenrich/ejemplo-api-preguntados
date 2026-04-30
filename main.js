@@ -14,7 +14,23 @@ const data = [
     respuesta: "B",
     opciones: ["C", "D", "E", "F"],
   },
+  {
+    pregunta: "C",
+    respuesta: "C",
+    opciones: ["C", "D", "E", "F"],
+  },
+  {
+    pregunta: "D",
+    respuesta: "D",
+    opciones: ["C", "D", "E", "F"],
+  },
+  {
+    pregunta: "E",
+    respuesta: "E",
+    opciones: ["C", "D", "E", "F"],
+  },
 ];
+
 
 const express = require("express");
 const app = express();
